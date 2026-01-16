@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lashk | Belleza y Cuidado Personal</title>
+
+    <!-- Enlace al archivo CSS  -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header id="encabezado">
+        <div class="contenedor-header">
+            <h1>Lashk</h1>
+            <p class="descripcion">
+                Especialistas en extensiones de pestañas, laminado de cejas y manicure/pedicure,
+                realzando tu belleza con calidad y profesionalismo.
+            </p>
+
+            <section class="mision-vision">
+                <h2>Misión</h2>
+                <p>
+                    Brindar servicios de belleza personalizados, seguros y de alta calidad,
+                    ayudando a nuestros clientes a sentirse seguros y radiantes.
+                </p>
+
+                <h2>Visión</h2>
+                <p>
+                    Ser una marca reconocida por su excelencia, confianza y cuidado en el área
+                    de la belleza y estética.
+                </p>
+            </section>
+        </div>
+    </header>
+
+    <!-- ================= SERVICIOS ================= -->
+    <main>
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2>
+
+            <div class="servicios-contenedor">
+
+                <!-- Extensiones de pestañas -->
+                <article class="servicio">
+                    <img 
+                        src="./imagess/ext.jpeg"
+                        alt="Extensiones de pestañas profesionales">
+                    <h3>Extensiones de Pestañas</h3>
+                    <p>
+                        Aplicación profesional de extensiones para lograr una mirada más intensa,
+                        elegante y natural.
+                    </p>
+                    <a href="#" class="enlace-servicio">Ver más</a>
+                </article>
+
+                <!-- Laminado de cejas -->
+                <article class="servicio">
+                    <img 
+                        src="imagess/laminado.webp" 
+                        alt="Laminado de cejas para un look definido">
+                    <h3>Laminado de Cejas</h3>
+                    <p>
+                        Técnica que alinea y fija las cejas para darles una apariencia más
+                        definida y ordenada.
+                    </p>
+                    <a href="#" class="enlace-servicio">Ver más</a>
+                </article>
+
+                <!-- Manicure y Pedicure -->
+                <article class="servicio">
+                    <img 
+                        src="imagess/manicure.webp" 
+                        alt="Servicio de manicure y pedicure profesional">
+                    <h3>Manicure & Pedicure</h3>
+                    <p>
+                        Cuidado completo de manos y pies con acabados elegantes y productos
+                        de alta calidad.
+                    </p>
+                    <a href="#" class="enlace-servicio">Ver más</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ================= CONTACTO ================= -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Déjanos tus datos y nos pondremos en contacto contigo.</p>
+
+            <form action="#" method="post" class="formulario-contacto">
+
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="telefono">Número de teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer id="pie-pagina">
+        <div class="footer-contenedor">
+            <nav class="redes-sociales" aria-label="Redes sociales">
+                <a href="#" aria-label="Instagram de Lashk">Instagram</a>
+                <a href="#" aria-label="Facebook de Lashk">Facebook</a>
+                <a href="#" aria-label="WhatsApp de Lashk">WhatsApp</a>
+            </nav>
+
+            <p class="copyright">
+                © 2026 Lashk. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

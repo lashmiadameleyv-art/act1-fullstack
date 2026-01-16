@@ -1,0 +1,199 @@
+/* ================= CONFIGURACIÓN GENERAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #fafafa;
+}
+
+/* ================= ENCABEZADO ================= */
+#encabezado {
+    background-color: #f6d6e0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#encabezado h1 {
+    font-size: 3rem;
+    color: #7a2e4d;
+    margin-bottom: 10px;
+}
+
+#encabezado .descripcion {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+.mision-vision h2 {
+    color: #7a2e4d;
+    margin-top: 20px;
+}
+
+.mision-vision p {
+    max-width: 700px;
+    margin: 10px auto;
+}
+
+/* ================= SECCIÓN SERVICIOS ================= */
+#servicios {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#servicios h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #7a2e4d;
+}
+
+.servicios-contenedor {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.servicio {
+    background-color: #fff0f5;
+    border-radius: 10px;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.servicio img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.servicio h3 {
+    color: #7a2e4d;
+    margin-bottom: 10px;
+}
+
+.servicio p {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.enlace-servicio {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #7a2e4d;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+.enlace-servicio:hover {
+    background-color: #5f233c;
+}
+
+/* ================= SECCIÓN CONTACTO ================= */
+#contacto {
+    padding: 60px 20px;
+    background-color: #f6d6e0;
+    text-align: center;
+}
+
+#contacto h2 {
+    font-size: 2rem;
+    color: #7a2e4d;
+    margin-bottom: 10px;
+}
+
+#contacto p {
+    margin-bottom: 30px;
+}
+
+.formulario-contacto {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.campo-formulario {
+    margin-bottom: 20px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    width: 100%;
+    background-color: #7a2e4d;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5f233c;
+}
+
+/* ================= PIE DE PÁGINA ================= */
+#pie-pagina {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.redes-sociales {
+    margin-bottom: 15px;
+}
+
+.redes-sociales a {
+    color: #f6d6e0;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    text-decoration: underline;
+}
+
+/* ================= DISEÑO RESPONSIVO ================= */
+@media (max-width: 768px) {
+
+    #encabezado h1 {
+        font-size: 2.2rem;
+    }
+
+    .servicios-contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .servicio {
+        width: 90%;
+    }
+
+    #contacto {
+        padding: 40px 15px;
+    }
+}
